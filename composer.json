@@ -1,0 +1,12 @@
+{
+  "name": "www/lab-composer",
+  "description": "Lab 13 Composer",
+  "require": {
+    "nesbot/carbon": "^3.11"
+  },
+  "autoload": {
+    "psr-4": {
+      "LabComposer\\": "src/"
+    }
+  }
+}
